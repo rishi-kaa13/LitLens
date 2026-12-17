@@ -1,0 +1,283 @@
+/* LitLens Academic SaaS Theme - Muted Lavender, Warm Grey, Charcoal */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap');
+
+:root {
+    --ll-bg: #F7F5F8;
+    --ll-card: #FFFFFF;
+    --ll-accent: #9180A6;
+    --ll-accent-dark: #6A5880;
+    --ll-accent-dark-hover: #58486B;
+    --ll-secondary: #C7B7D5;
+    --ll-lavender-light: #E7E0ED;
+    --ll-text: #4B4354;
+    --ll-text-strong: #322B3A;
+    --ll-text-muted: #766D7C;
+    --ll-border: #DED6E5;
+    --ll-shadow: 0 2px 10px rgba(75, 67, 84, 0.06);
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--ll-text);
+}
+
+.stApp {
+    background-color: var(--ll-bg);
+    color: var(--ll-text);
+}
+
+/* Main container spacing */
+.main .block-container {
+    padding-top: 1.75rem;
+    padding-bottom: 3rem;
+    max-width: 1220px;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #EFEBF3;
+    border-right: 1px solid var(--ll-border);
+}
+
+[data-testid="stSidebar"] * {
+    color: var(--ll-text);
+}
+
+/* Headings */
+h1, h2, h3, .ll-serif {
+    font-family: 'Source Serif 4', Georgia, serif;
+    color: var(--ll-text-strong);
+    letter-spacing: -0.01em;
+}
+
+/* Brand block in sidebar */
+.ll-brand {
+    background-color: var(--ll-card);
+    border: 1px solid var(--ll-border);
+    border-radius: 14px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--ll-shadow);
+}
+
+.ll-brand-title {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--ll-text-strong);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.ll-brand-tagline {
+    font-size: 0.84rem;
+    color: var(--ll-text-muted);
+    margin-top: 0.25rem;
+    font-style: italic;
+}
+
+/* Content Cards */
+.ll-card {
+    background-color: var(--ll-card);
+    border: 1px solid var(--ll-border);
+    border-radius: 14px;
+    padding: 1.25rem 1.4rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--ll-shadow);
+    color: var(--ll-text);
+}
+
+.ll-card-soft {
+    background-color: var(--ll-lavender-light);
+    border: 1px solid var(--ll-border);
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--ll-text-strong);
+}
+
+.ll-hero {
+    background: linear-gradient(135deg, #FFFFFF 0%, #EFE9F5 100%);
+    border: 1px solid var(--ll-border);
+    border-left: 5px solid var(--ll-accent);
+    border-radius: 16px;
+    padding: 1.6rem 1.8rem;
+    margin-bottom: 1.3rem;
+    box-shadow: var(--ll-shadow);
+}
+
+.ll-hero h1 {
+    margin: 0 0 0.35rem 0;
+    font-size: 2rem;
+    color: var(--ll-text-strong);
+}
+
+.ll-hero p {
+    margin: 0;
+    color: var(--ll-text);
+    font-size: 1rem;
+}
+
+/* Metric KPI Cards */
+.ll-metric-card {
+    background-color: var(--ll-card);
+    border: 1px solid var(--ll-border);
+    border-top: 4px solid var(--ll-accent);
+    border-radius: 14px;
+    padding: 1rem 1.1rem;
+    box-shadow: var(--ll-shadow);
+    text-align: left;
+    min-height: 108px;
+}
+
+.ll-metric-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ll-text-muted);
+    margin-bottom: 0.35rem;
+}
+
+.ll-metric-value {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 1.95rem;
+    font-weight: 700;
+    color: var(--ll-text-strong);
+    line-height: 1.1;
+}
+
+/* Badges & Pills (always dark text on light lavender for >= 7:1 contrast) */
+.ll-badge {
+    display: inline-block;
+    background-color: var(--ll-lavender-light);
+    color: var(--ll-text-strong);
+    border: 1px solid var(--ll-secondary);
+    border-radius: 999px;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-right: 0.4rem;
+    margin-bottom: 0.3rem;
+}
+
+.ll-badge-muted {
+    display: inline-block;
+    background-color: #F2EFF5;
+    color: var(--ll-text);
+    border: 1px solid var(--ll-border);
+    border-radius: 999px;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.76rem;
+    font-weight: 500;
+    margin-right: 0.4rem;
+    margin-bottom: 0.3rem;
+}
+
+/* Notice / Disclaimer Banner */
+.ll-notice {
+    background-color: #F1ECF6;
+    border: 1px solid var(--ll-secondary);
+    border-left: 4px solid var(--ll-accent-dark);
+    border-radius: 10px;
+    padding: 0.85rem 1.05rem;
+    color: var(--ll-text-strong);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+/* Buttons - High-contrast accessible primary and secondary buttons */
+.stButton > button,
+.stDownloadButton > button,
+.stLinkButton > a {
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    transition: all 0.15s ease-in-out !important;
+}
+
+.stButton > button[kind="primary"],
+.stDownloadButton > button[kind="primary"] {
+    background-color: var(--ll-accent-dark) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--ll-accent-dark) !important;
+}
+
+.stButton > button[kind="primary"]:hover,
+.stDownloadButton > button[kind="primary"]:hover {
+    background-color: var(--ll-accent-dark-hover) !important;
+    border-color: var(--ll-accent-dark-hover) !important;
+    color: #FFFFFF !important;
+}
+
+.stButton > button[kind="secondary"],
+.stDownloadButton > button[kind="secondary"],
+.stLinkButton > a {
+    background-color: var(--ll-card) !important;
+    color: var(--ll-text-strong) !important;
+    border: 1px solid var(--ll-secondary) !important;
+}
+
+.stButton > button[kind="secondary"]:hover,
+.stDownloadButton > button[kind="secondary"]:hover,
+.stLinkButton > a:hover {
+    background-color: var(--ll-lavender-light) !important;
+    color: var(--ll-text-strong) !important;
+    border-color: var(--ll-accent) !important;
+}
+
+/* Inputs and Text Areas */
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] > div,
+.stMultiSelect div[data-baseweb="select"] > div {
+    background-color: var(--ll-card) !important;
+    color: var(--ll-text-strong) !important;
+    border-color: var(--ll-border) !important;
+    border-radius: 10px !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 0.4rem;
+    border-bottom: 1px solid var(--ll-border);
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: #EFEBF3;
+    color: var(--ll-text-strong);
+    border-radius: 10px 10px 0 0;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: var(--ll-card) !important;
+    color: var(--ll-accent-dark) !important;
+    border-bottom: 3px solid var(--ll-accent-dark) !important;
+}
+
+/* Activity list item */
+.ll-activity-item {
+    background-color: var(--ll-card);
+    border: 1px solid var(--ll-border);
+    border-radius: 10px;
+    padding: 0.7rem 0.95rem;
+    margin-bottom: 0.55rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.ll-activity-desc {
+    color: var(--ll-text-strong);
+    font-size: 0.92rem;
+    font-weight: 500;
+}
+
+.ll-activity-time {
+    color: var(--ll-text-muted);
+    font-size: 0.78rem;
+    white-space: nowrap;
+}
